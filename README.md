@@ -8,7 +8,7 @@ Each host gets in-toto 3.1.0 in a virtual environment of its own under `/opt/in-
 
 ```hcl
 module "in_toto" {
-  source = "github.com/conn3xorg/circuit-in-toto?ref=v0.1.1"
+  source = "github.com/conn3xorg/circuit-in-toto?ref=v0.1.2"
 
   hosts                = { build = "203.0.113.10", release = "203.0.113.11" }
   ssh_private_key_file = "~/.ssh/id_ed25519"
